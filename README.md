@@ -1,4 +1,2 @@
 
 # PYTHON
-
-fdsg
